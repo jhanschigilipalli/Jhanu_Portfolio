@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- Static site: plain HTML + CSS only. One file per page; no JavaScript. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Jhansi Chigilipalli — full stack web developer. Portfolio home."
+    />
+    <title>Jhansi Chigilipalli | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main-content main-content--home">
+      <div class="home-hero-wrap">
+        <section class="hero hero--page" aria-labelledby="hero-heading">
+          <div class="image-section hero__media">
+            <img src="jhansi.png" alt="Portrait of Jhansi Chigilipalli" width="380" height="380" />
+          </div>
+          <div class="text-section hero__body">
+            <p class="hero__kicker">Portfolio · Full stack development</p>
+            <h1 id="hero-heading">Jhansi Chigilipalli</h1>
+            <p class="hero__tagline">Full stack web developer</p>
+            <div class="hero__divider" aria-hidden="true"></div>
+            <h2 class="hero__section-title">Summary</h2>
+            <p class="hero__lead">
+              M.C.A. graduate with a strong foundation in computer science and hands-on experience
+              building end-to-end web experiences — from responsive front ends to APIs and
+              persistence layers. I value clean structure, readable code, and close collaboration
+              with stakeholders to deliver maintainable solutions.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="projects.html">View projects</a>
+              <a class="btn btn--ghost" href="contact.html">Contact</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer-container">
+      <div class="footer-icons">
+        <a href="mailto:jhansichigilipalli1904@gmail.com" aria-label="Email"
+          ><i class="bi bi-envelope"></i
+        ></a>
+        <a
+          href="https://www.linkedin.com/in/jhansi-chigilipalli-9ab65b3b0/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          ><i class="bi bi-linkedin"></i
+        ></a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+          ><i class="bi bi-github"></i
+        ></a>
+      </div>
+      <p class="footer-note">© Jhansi Chigilipalli</p>
+    </footer>
+  </body>
+</html>
